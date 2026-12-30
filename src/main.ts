@@ -23,6 +23,7 @@ import iconOptombai from "./assets/app-icons/optombai.jpg";
 import iconSezUs from "./assets/app-icons/sez-us.jpg";
 import iconSikaProClub from "./assets/app-icons/sika-pro-club.jpg";
 import iconStudent from "./assets/app-icons/student.png";
+import iconTileDays from "./assets/app-icons/tile-days.png";
 import iconTilbil from "./assets/app-icons/tilbil.png";
 import iconOshsuLibrary from "./assets/app-icons/oshsu-library.svg";
 import imgMp from "./assets/mp.jpeg";
@@ -91,6 +92,7 @@ const getText = (value: string | LocalizedText) =>
 const logoUrl = imgLogo;
 
 const projectIcons: Record<string, string> = {
+  "tile-days": iconTileDays,
   "add-test": iconAddTest,
   alltrust: iconAlltrust,
   "ayda-taxi": iconAydaTaxi,
@@ -617,6 +619,27 @@ const leaders: Leader[] = [
 
 const studioProjects: StudioProject[] = [
   {
+    id: "tile-days",
+    title: "Tile Days",
+    summary: localized(
+      "Трекер привычек для iPhone и iPad: год каждой привычки в виде плиток, серии и напоминания без интернета.",
+      "iPhone жана iPad үчүн адаттарды көзөмөлдөө тиркемеси: ар бир адаттын жылы плиткалар менен, сериялар жана интернетсиз эскертүүлөр.",
+      "Habit tracker for iPhone and iPad: a year of every habit in tiles, streaks, and offline reminders.",
+    ),
+    appStoreId: "6832063468",
+    appStoreCountry: "us",
+    links: [
+      {
+        label: "Website",
+        url: "https://tiledays.oimosoft.com/",
+      },
+      {
+        label: "App Store",
+        url: "https://apps.apple.com/app/id6832063468",
+      },
+    ],
+  },
+  {
     id: "belgi",
     title: "Белги",
     summary: localized(
@@ -976,6 +999,7 @@ const studioProjects: StudioProject[] = [
 
 const preferredProjectOrder = [
   "belgi",
+  "tile-days",
   "oshsu-library",
   "ayda-taxi",
   "sez-us",
